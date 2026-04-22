@@ -1,38 +1,68 @@
-.main_body {
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+.main {
+  flex: 1 0 auto;
+}
+
+._container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0px 20px;
+}
+@media (max-width: 1280px) {
+  ._container {
+    max-width: 970px;
+  }
+}
+@media (max-width: 991.98px) {
+  ._container {
+    max-width: 750px;
+  }
+}
+@media (max-width: 767.98px) {
+  ._container {
+    max-width: none;
+    padding: 0 10px;
+  }
+}
+
+main_body {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   border: 3px solid gray;
+  gap: 10px 10px;
 }
-.main_body__carts {
+main_body__carts {
+  padding: 20px 15px;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
   gap: 10px;
 }
-.main_body__carts_img {
-  height: 200px;
-  width: auto;
+main_body__carts_img {
+  height: 120px;
+  margin: 15px auto;
+  max-width: 100%;
 }
-.main_body__carts_name {
+main_body__carts_name {
   color: black;
   text-align: center;
   font-family: "Montserrat";
   font-size: 18px;
   font-weight: 600;
 }
-.main_body__carts_price {
+main_body__carts_price {
   color: rgb(9, 173, 9);
   text-align: center;
   font-size: 16px;
   font-family: "Montserrat";
   font-weight: 500;
 }
-.main_body__buyer {
+main_body__buyer {
   display: flex;
   gap: 20px;
 }
-.main_body__buyer_sell button {
+main_body__buyer_sell button {
   color: black;
   background-color: rgb(193, 193, 193);
   font-size: 20px;
@@ -42,18 +72,19 @@
   font-family: "Montserrat";
   font-weight: 500;
 }
-.main_body__buyer_sell button .active {
+main_body__buyer_sell button .active {
   color: white;
   background-color: rgb(255, 4, 4);
 }
-.main_body__buyer_count {
+main_body__buyer_count {
   background-color: white;
   color: black;
   border: 1px solid black;
   border-radius: 10px;
 }
-.main_body__buyer_buy button {
-  background-color: green;
+main_body__buyer_buy button {
+  background-color: #2ecc71;
+  background: linear-gradient(180deg, #2ecc71, #1abc9c);
   color: white;
   font-family: "Montserrat";
   font-size: 20px;
@@ -62,44 +93,44 @@
   text-align: center;
   font-weight: 500;
 }
-.main_receipt__title {
+main_receipt__title {
   color: black;
   text-align: center;
   font-family: 22px;
   font-weight: 600;
   font-family: "Montserrat";
 }
-.main_receipt__items {
+main_receipt__items {
   display: flex;
   justify-content: center;
 }
-.main_receipt__items_name {
+main_receipt__items_name {
   font-family: "Montserrat";
   font-size: 16px;
   font-weight: 400;
 }
-.main_receipt__items_count {
+main_receipt__items_count {
   font-family: "Montserrat";
   font-size: 16px;
   font-weight: 400;
 }
-.main_receipt__items_price {
+main_receipt__items_price {
   color: rgb(3, 188, 3);
   font-family: 16px;
   font-weight: 400;
   font-family: "Montserrat";
 }
-.main_receipt__output {
+main_receipt__output {
   display: flex;
   flex-direction: row;
 }
-.main_receipt__output_total {
+main_receipt__output_total {
   color: black;
   font-family: "Montserrat";
   font-size: 18px;
   font-family: 500;
 }
-.main_receipt__output_price {
+main_receipt__output_price {
   color: rgb(3, 188, 3);
   font-family: 18px;
   font-weight: 400;
@@ -108,7 +139,8 @@
 
 .head_block {
   text-align: center;
-  background-color: rgb(0, 182, 0);
+  background-color: #2ecc71;
+  background: linear-gradient(180deg, #2ecc71, #1abc9c);
 }
 .head_block__money {
   color: white;
